@@ -1,0 +1,5 @@
+sentence = (input("enter the sentenec:"))
+old_word = (input("enter the word to be replace:"))
+new_word = (input("enter the new word to be added:"))
+new_sentence = sentence.replace(old_word,new_word)
+print("modified sentence:",new_sentence)
